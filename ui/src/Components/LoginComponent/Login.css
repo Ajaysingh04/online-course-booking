@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 1. Main Wrapper (Full Page Background) */
+.login_wrapper, .register_section, .course_main, .batchlist_main {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a; /* Deep Navy Blue */
+  background: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.1) 0%, transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(99, 102, 241, 0.1) 0%, transparent 40%);
+  padding: 40px 20px;
+}
+
+/* 2. Central Card Styling */
+.login_card, .register_card, .course_card, .batchlist_card {
+  width: 100%;
+  max-width: 500px; /* Lists ke liye aap width manually 1100px kar sakte hain */
+  padding: 3rem 2.5rem;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* 3. Typography */
+h2 {
+  color: #0f172a;
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* 4. Form & Input Groups */
+.input_group, .form_group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input_group label, .form_group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #334155;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 5. INPUT TEXT COLOR (BLACK UPDATE) */
+.input_group input, .form_group input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  font-size: 1rem;
+  
+  /* Yahan typed text black hoga */
+  color: #000000 !important; 
+  font-weight: 500;
+  
+  transition: all 0.3s ease;
+}
+
+.input_group input:focus, .form_group input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+  color: #000000;
+}
+
+/* Placeholder styling */
+input::placeholder {
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+/* 6. Buttons */
+.login_btn, .register_btn, .course_btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #4f46e5); /* Modern Blue */
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.login_btn:hover, .register_btn:hover, .course_btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+}
+
+.login_btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* 7. Success & Error Messages */
+.success_msg, .error_msg, .form_message {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.success_msg {
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.error_msg {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* 8. Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 9. Responsive */
+@media (max-width: 500px) {
+  .login_card, .register_card, .course_card {
+    padding: 2rem 1.5rem;
+    border-radius: 15px;
+  }
+}

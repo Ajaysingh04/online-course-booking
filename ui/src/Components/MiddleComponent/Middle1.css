@@ -1,0 +1,112 @@
+/* Middle1.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap');
+
+.courses_section {
+  padding: 100px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* Header */
+.courses_header {
+  margin-bottom: 60px;
+}
+
+.courses_header h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  color: #0f172a;
+  margin-bottom: 15px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.courses_header p {
+  color: #64748b;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Cards Container */
+.courses_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  justify-items: center;
+}
+
+/* Individual Card */
+.course_card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  max-width: 360px;
+  text-align: left;
+}
+
+.course_card .img_wrapper {
+  overflow: hidden;
+  height: 200px;
+  position: relative;
+}
+
+.course_card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.course_card h3 {
+  padding: 24px 20px;
+  color: #1e293b;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Hover Effects */
+.course_card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+  border-color: #3b82f6;
+}
+
+.course_card:hover img {
+  transform: scale(1.1);
+}
+
+.course_card:hover h3 {
+  color: #2563eb;
+}
+
+/* Bottom Border Accent */
+.course_card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background: #2563eb;
+  transition: width 0.4s ease;
+}
+
+.course_card:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .courses_section {
+    padding: 60px 5%;
+  }
+  .courses_header h2 {
+    font-size: 2rem;
+  }
+}

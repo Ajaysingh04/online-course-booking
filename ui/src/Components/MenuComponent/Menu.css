@@ -1,0 +1,78 @@
+/* Menu.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap');
+
+.menu {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 70px; /* Header ke niche chipakne ke liye */
+  z-index: 900;
+  padding: 0.5rem 0;
+}
+
+/* Menu List */
+.menu ul {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 8px;
+}
+
+/* Links */
+.menu ul li a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #64748b; /* Muted slate color */
+  font-family: 'Inter', sans-serif;
+  font-size: 0.925rem;
+  font-weight: 500;
+  border-radius: 8px; /* Pill shape effect */
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover Effect */
+.menu ul li a:hover {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Active Link - Professional Pill Style */
+.menu ul li a.active {
+  background: #eff6ff; /* Light blue background */
+  color: #2563eb; /* Primary blue text */
+  font-weight: 600;
+}
+
+/* Logout link specific styling */
+.menu ul li a[href="/logout"] {
+  color: #ef4444;
+}
+
+.menu ul li a[href="/logout"]:hover {
+  background: #fef2f2;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+  .menu {
+    overflow-x: auto; /* Mobile par swipe karne ke liye */
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .menu ul {
+    justify-content: flex-start; /* Left align on mobile */
+    padding: 10px;
+  }
+
+  /* Hide scrollbar for clean look */
+  .menu::-webkit-scrollbar {
+    display: none;
+  }
+}

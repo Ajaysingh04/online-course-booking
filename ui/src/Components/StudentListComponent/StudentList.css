@@ -1,0 +1,155 @@
+/* StudentList.css */
+:root {
+    --std-primary: #6366f1;
+    --std-danger: #ef4444;
+    --std-success: #10b981;
+    --std-bg: #f1f5f9;
+    --std-text: #1e293b;
+    --std-border: #e2e8f0;
+}
+
+.StudentPortal_Wrapper {
+    background-color: var(--std-bg);
+    min-height: 100vh;
+    padding: 40px 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.StudentPortal_Container {
+    width: 90%; /* Essential 90% Width */
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.StudentPortal_Card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border: 1px solid var(--std-border);
+}
+
+.StudentPortal_Header {
+    padding: 25px 35px;
+    background: #fff;
+    border-bottom: 2px solid #f8fafc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.StudentPortal_Title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--std-text);
+    margin: 0;
+}
+
+.StudentPortal_Badge {
+    background: #eef2ff;
+    color: var(--std-primary);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.StudentPortal_TableScroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.StudentPortal_Table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.StudentPortal_Table th {
+    background: #f8fafc;
+    padding: 15px 35px;
+    text-align: left;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: 0.05em;
+}
+
+.StudentPortal_Table td {
+    padding: 20px 35px;
+    border-bottom: 1px solid #f1f5f9;
+    color: var(--std-text);
+    vertical-align: middle;
+}
+
+.StudentPortal_Row:hover {
+    background-color: #fcfdfe;
+}
+
+.StudentPortal_BoldText {
+    font-weight: 600;
+}
+
+.StudentPortal_ContactInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.StudentPortal_ContactInfo small {
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.StudentPortal_RolePill {
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    text-transform: capitalize;
+}
+
+/* Status Labels */
+.status_label {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.status_label.active { background: #dcfce7; color: #15803d; }
+.status_label.inactive { background: #fee2e2; color: #b91c1c; }
+
+/* Action Buttons */
+.StudentPortal_Actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn_action {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn_action.status {
+    background-color: #f1f5f9;
+    color: var(--std-primary);
+}
+
+.btn_action.status:hover {
+    background-color: var(--std-primary);
+    color: white;
+}
+
+.btn_action.delete {
+    background-color: #fff1f2;
+    color: var(--std-danger);
+}
+
+.btn_action.delete:hover {
+    background-color: var(--std-danger);
+    color: white;
+}

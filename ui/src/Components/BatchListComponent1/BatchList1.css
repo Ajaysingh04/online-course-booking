@@ -1,0 +1,179 @@
+/* --- Root Variables for easy Theme Changes --- */
+:root {
+  --portal-primary: #4f46e5;
+  --portal-primary-dark: #3730a3;
+  --portal-bg: #f8fafc;
+  --portal-card-bg: #ffffff;
+  --portal-text-main: #1e293b;
+  --portal-text-sub: #64748b;
+  --portal-border: #e2e8f0;
+  --portal-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Layout --- */
+.CoursePortal_Wrapper {
+  min-height: 100vh;
+  background-color: var(--portal-bg);
+  padding: 3rem 1rem;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.CoursePortal_Container {
+  width: 90%; /* As per your requirement */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.CoursePortal_Card {
+  background: var(--portal-card-bg);
+  border-radius: 1rem;
+  box-shadow: var(--portal-shadow);
+  border: 1px solid var(--portal-border);
+  overflow: hidden;
+}
+
+/* --- Header --- */
+.CoursePortal_Header {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--portal-border);
+  background: linear-gradient(to right, #ffffff, #fdfdff);
+}
+
+.CoursePortal_Title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--portal-text-main);
+  margin: 0;
+}
+
+.CoursePortal_Badge {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid #d1fae5;
+}
+
+/* --- Table Styles --- */
+.CoursePortal_TableScroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.CoursePortal_Table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.CoursePortal_Table th {
+  background: #f8fafc;
+  padding: 1rem 1.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--portal-text-sub);
+  font-weight: 600;
+  border-bottom: 1px solid var(--portal-border);
+}
+
+.CoursePortal_Table td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--portal-border);
+  color: var(--portal-text-main);
+  vertical-align: middle;
+}
+
+.CoursePortal_Row:hover {
+  background-color: #f1f5f9;
+  transition: background 0.2s ease;
+}
+
+/* --- Component Specifics --- */
+.CoursePortal_IdPill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: #eff6ff;
+  color: #1e40af;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  border: 1px solid #dbeafe;
+}
+
+.CoursePortal_BoldText {
+  font-weight: 600;
+  color: var(--portal-text-main);
+}
+
+.CoursePortal_DateText {
+  color: var(--portal-text-sub);
+  font-size: 0.9rem;
+}
+
+.CoursePortal_FacultyBox {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.CoursePortal_Avatar {
+  width: 32px;
+  height: 32px;
+  background: var(--portal-primary);
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.CoursePortal_FacultyName {
+  font-weight: 500;
+}
+
+/* --- Button --- */
+.CoursePortal_ActionBtn {
+  background-color: var(--portal-primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: inline-block;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+}
+
+.CoursePortal_ActionBtn:hover {
+  background-color: var(--portal-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3);
+}
+
+/* --- Status Messages --- */
+.CoursePortal_StatusMsg {
+  text-align: center;
+  padding: 3rem !important;
+  color: var(--portal-text-sub);
+  font-style: italic;
+}
+
+.CoursePortal_Loading {
+  color: var(--portal-primary);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .CoursePortal_Container { width: 95%; }
+  .CoursePortal_Header { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .CoursePortal_Table th, .CoursePortal_Table td { padding: 0.75rem 1rem; }
+}

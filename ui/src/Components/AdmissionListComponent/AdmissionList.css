@@ -1,0 +1,153 @@
+/* AdmissionList.css */
+
+/* Page Wrapper */
+.adm-page-wrapper {
+    padding: 30px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Container */
+.adm-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Header Section */
+.adm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 30px;
+    background: #ffffff;
+    border-bottom: 2px solid #f1f1f1;
+}
+
+.adm-title {
+    font-size: 1.5rem;
+    color: #2d3436;
+    margin: 0;
+    font-weight: 700;
+}
+
+.adm-stats {
+    text-align: right;
+    font-size: 0.95rem;
+    color: #636e72;
+    line-height: 1.6;
+}
+
+.adm-stats strong {
+    color: #0984e3;
+    font-size: 1.1rem;
+}
+
+/* Table Container for Horizontal Scrolling */
+.adm-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Modern Table Styles */
+.adm-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.adm-table th {
+    background-color: #f1f3f5;
+    color: #495057;
+    padding: 15px 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+}
+
+.adm-table td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #edf2f7;
+    color: #2d3436;
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+.adm-table tr:hover {
+    background-color: #f8fbff;
+}
+
+/* Batch Info Styling */
+.batch-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.batch-title {
+    font-weight: 600;
+    color: #2d3436;
+}
+
+.batch-id {
+    font-size: 0.75rem;
+    color: #b2bec3;
+}
+
+/* Amount Cell */
+.amount-cell {
+    font-weight: 700;
+    color: #2d3436;
+}
+
+/* Status Pills */
+.status-pill {
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    display: inline-block;
+}
+
+/* Dynamic Status Colors */
+.status-pill.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-pill.pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-pill.failed {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Utility Classes */
+.font-mono {
+    font-family: 'Courier New', Courier, monospace;
+    color: #636e72;
+}
+
+.payment-id small {
+    color: #95a5a6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .adm-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .adm-stats {
+        text-align: left;
+    }
+}
